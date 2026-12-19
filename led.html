@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LED экран | Smart School</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/script.js" defer></script>
+</head>
+<body>
+<div id="root" class="auth-screen ss-auth-loading" role="status">Жүйе жүктелуде…</div>
+
+<template id="tpl-led">
+  <div class="page-intro"><div><h1>LED экран</h1><p>Мектептің нақты беттері автоматты түрде ауысады</p></div><div class="action-group"><button class="secondary" id="led-toggle"><i data-icon="pause"></i> Тоқтату</button><button class="primary" id="led-full"><i data-icon="maximize-2"></i> Толық экран</button></div></div>
+  <section class="led live-led" id="led-screen"><div class="led-head"><div><b data-school></b><small data-year></small></div><div class="led-heading"><strong id="led-label">Басты бет</strong><span id="led-clock"></span></div><div class="action-group"><button class="led-control" id="led-prev" aria-label="Алдыңғы слайд"><i data-icon="chevron-left"></i></button><button class="led-control" id="led-next" aria-label="Келесі слайд"><i data-icon="chevron-right"></i></button><button class="led-control" id="led-exit" aria-label="Толық экраннан шығу" hidden><i data-icon="minimize-2"></i></button></div></div><iframe id="led-frame" title="Smart School бетінің көрінісі" src="about:blank"></iframe><div class="led-foot"><span id="led-counter"></span><div class="led-progress"><div id="led-progress"></div></div><span id="led-seconds"></span></div></section>
+  <section class="card compact-card space-top"><div class="section-head"><div><h3>Слайдтарды басқару</h3><p>Әкімшілік панель мен авторизация көрсетілмейді.</p></div><label>Ауысу уақыты<select id="led-interval"><option value="10">10 сек</option><option value="15">15 сек</option><option value="20">20 сек</option><option value="30">30 сек</option></select></label></div><div id="led-slides" class="led-slides"></div></section>
+</template>
+</body>
+</html>
