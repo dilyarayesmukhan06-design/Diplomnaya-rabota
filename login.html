@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Авторизация | Smart School</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/script.js" defer></script>
+</head>
+<body>
+<div id="root" class="auth-screen ss-auth-loading" role="status">Жүйе жүктелуде…</div>
+
+<template id="tpl-login">
+  <div class="auth-screen"><div class="auth-glow auth-glow-a"></div><div class="auth-glow auth-glow-b"></div>
+    <div class="auth-layout"><section class="auth-intro">
+      <div class="auth-logo"><i data-icon="graduation-cap"></i> SMART SCHOOL</div>
+      <span class="auth-kicker">OTAN MEKTEP · DIGITAL CAMPUS</span>
+      <h1>Мектепті басқарудың <em>жаңа деңгейі.</em></h1>
+      <p>Сабақ кестесі, мектеп жаңалықтары, Smart AI және әкімшілік құралдары — бір цифрлық кеңістікте.</p>
+      <div class="auth-feature"><i data-icon="check-circle-2"></i> Әкімшілік басқару панелі</div>
+      <div class="auth-feature"><i data-icon="check-circle-2"></i> Сабақ кестесі және хабарландырулар</div>
+      <div class="auth-feature"><i data-icon="check-circle-2"></i> Интерактивті ақпараттық экран</div>
+    </section><form class="auth-card" id="auth-form">
+      <div class="auth-icon"><i data-icon="lock-keyhole"></i></div><h2 id="auth-title">Жүйеге кіру</h2><p id="auth-subtitle">Өз аккаунтыңызбен кіріңіз</p>
+      <div id="register-fields" hidden>
+        <label>Аты-жөні <div class="auth-input"><i data-icon="user-round"></i><input name="name" id="auth-name" placeholder="Толық аты-жөніңіз" maxlength="100" autocomplete="name"></div></label>
+        <label>Email <div class="auth-input"><i data-icon="mail"></i><input name="email" id="auth-email" type="email" placeholder="example@mail.com" autocomplete="email"></div></label>
+      </div>
+      <label>Логин <div class="auth-input"><i data-icon="user-round"></i><input name="username" required id="auth-username" placeholder="Логинді енгізіңіз" autocomplete="username" maxlength="254"></div></label>
+      <label>Құпиясөз <div class="auth-input"><i data-icon="lock-keyhole"></i><input name="password" required id="auth-password" type="password" placeholder="Құпиясөзді енгізіңіз" autocomplete="current-password" maxlength="128"><button type="button" id="toggle-password" aria-label="Құпиясөзді көрсету"><i data-icon="eye"></i></button></div></label>
+      <div id="password-rules" hidden><div class="ss-password-meter"><div class="ss-meter-track"><div id="meter-bar"></div></div><strong id="meter-label">Әлсіз</strong><div class="ss-rule-list" id="rule-list"></div></div>
+        <label>Құпиясөзді қайталау <div class="auth-input"><i data-icon="lock-keyhole"></i><input id="auth-confirm" name="confirm" type="password" placeholder="Қайта енгізіңіз" autocomplete="new-password" maxlength="128"></div></label><p class="ss-password-mismatch" id="password-mismatch" hidden>Құпиясөздер сәйкес келмейді</p>
+      </div>
+      <div id="auth-error" class="auth-error" role="alert" hidden></div>
+      <button class="auth-submit" id="auth-submit" type="submit">Кіру <i data-icon="chevron-right"></i></button>
+      <div class="ss-auth-switch"><span id="auth-switch-label">Аккаунтыңыз жоқ па?</span><button id="auth-switch" type="button">Тіркелу</button></div>
+      <p class="demo-hint">Әкімші: <b>admin</b> және серверді алғаш іске қосқанда орнатылған құпиясөз. Жаңа тіркелгендер — қолданушы (Customer).</p>
+    </form></div></div>
+</template>
+</body>
+</html>
