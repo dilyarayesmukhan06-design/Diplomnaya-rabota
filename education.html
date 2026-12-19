@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Қосымша білім беру | Smart School</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/script.js" defer></script>
+</head>
+<body>
+<div id="root" class="auth-screen ss-auth-loading" role="status">Жүйе жүктелуде…</div>
+
+<template id="tpl-education">
+  <div class="page-intro"><div><h1>Қосымша білім беру</h1><p>Үйірмелер, секциялар және мектептен тыс сабақтар</p></div><button class="primary admin-only" id="open-education"><i data-icon="plus"></i> Үйірме қосу</button></div>
+  <section class="card compact-card"><label>Үйірме іздеу<div class="searchfield"><i data-icon="search"></i><input id="education-search" placeholder="Атауы, сынып немесе кабинет"></div></label></section>
+  <div class="news-cards" id="education-list"></div>
+  <p class="hint">Үйірмелердің бастапқы кестесі — өңдеуге болатын демонстрациялық дерек.</p>
+</template>
+</body>
+</html>
