@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Сабақ кестесі | Smart School</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/script.js" defer></script>
+</head>
+<body>
+<div id="root" class="auth-screen ss-auth-loading" role="status">Жүйе жүктелуде…</div>
+
+<template id="tpl-schedule">
+  <div class="page-intro"><div><h1>Сабақ кестесі</h1><p>1–11 сыныптар · дүйсенбі – жұма · екі ауысым</p></div><span class="tag" data-year></span></div>
+  <section class="card">
+    <div class="section-head"><div><h3>Сыныпты таңдаңыз</h3><p>Сынып пен ауысымға сәйкес сабақтар көрсетіледі</p></div><span class="tag" id="current-school-time"></span></div>
+    <div class="grade-tabs" id="grade-tabs" aria-label="Сыныптар"></div>
+    <div class="schedule-toolbar"><label>Сынып<select id="class-select"></select></label><div class="shift-switch" aria-label="Ауысым"><button id="shift-one" type="button">1 АУЫСЫМ</button><button id="shift-two" type="button">2 АУЫСЫМ</button></div><label>Пәнді іздеу<div class="searchfield"><i data-icon="search"></i><input id="subject-search" placeholder="Мысалы: Математика"><button type="button" class="iconbtn" id="clear-search" aria-label="Сұранысты жою"><i data-icon="x"></i></button></div></label></div>
+    <div class="weekbar"><button class="iconbtn" id="prev-week" aria-label="Алдыңғы апта"><i data-icon="chevron-left"></i></button><strong id="week-label"></strong><button class="iconbtn" id="next-week" aria-label="Келесі апта"><i data-icon="chevron-right"></i></button><button class="secondary" id="today-week">Осы апта</button></div>
+    <div class="schedule-body"><div class="day-tabs vertical" id="day-tabs" aria-label="Апта күндері"></div><div class="lesson-region"><div class="section-head lesson-heading"><div><h3 id="lesson-heading"></h3><p id="lesson-subheading"></p></div><span class="tag" id="lesson-count"></span></div><div id="search-status" class="inline-status" role="status" hidden></div><div class="lesson-list" id="lesson-list"></div></div></div>
+    <p class="hint">Апталық қайталанатын кесте үлгісі. Мектептің нақты дерегін әкімші өзгерте алады. Сенбі және жексенбі — сабақ жоқ.</p>
+  </section>
+</template>
+</body>
+</html>
