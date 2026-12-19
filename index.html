@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Басты бет | Smart School</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/script.js" defer></script>
+</head>
+<body>
+<div id="root" class="auth-screen ss-auth-loading" role="status">Жүйе жүктелуде…</div>
+
+<template id="tpl-index">
+  <section class="hero"><div class="hero-copy"><span class="hero-tag">OTAN MEKTEP · <span data-year></span></span><h1>Smart School-ға <em>қош келдіңіз!</em></h1><p><span data-school></span> · Мектептің сабақ кестесін, жаңалықтарын және жетістіктерін бір жерден көріңіз.</p><a class="primary" href="/schedule.html">Сабақ кестесін көру <i data-icon="arrow-right"></i></a></div><div class="hero-art"><span class="spark one">✦</span><div class="art-orbit"><i data-icon="graduation-cap" data-size="100"></i></div><span class="spark two">✧</span></div></section>
+  <div class="stats" id="home-stats"></div>
+  <section class="card quote-card"><div class="quote-icon"><i data-icon="quote"></i></div><div><span class="eyebrow">АПТА ДӘЙЕКСӨЗІ</span><h3 id="weekly-quote"></h3></div></section>
+  <div class="two-col"><section class="card"><div class="section-head"><div><h3>Соңғы хабарландырулар</h3><p>Мектеп өмірінен жаңалықтар</p></div><a class="linkbtn" href="/news.html">Барлығы <i data-icon="chevron-right"></i></a></div><div id="recent-news"></div></section><section class="card"><div class="section-head"><div><h3>Жылдам қолжетімділік</h3><p>Қажетті бөлімге өтіңіз</p></div></div><div class="quick-grid" id="home-quick"></div></section></div>
+</template>
+</body>
+</html>
