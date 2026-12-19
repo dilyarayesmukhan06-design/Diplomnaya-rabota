@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart AI көмекші | Smart School</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/script.js" defer></script>
+</head>
+<body>
+<div id="root" class="auth-screen ss-auth-loading" role="status">Жүйе жүктелуде…</div>
+
+<template id="tpl-ai">
+  <div class="page-intro"><div><h1>Smart AI көмекші</h1><p>Мектеп туралы сұрақтарыңызға жауап алыңыз</p></div><span class="tag">Офлайн көмекші</span></div>
+  <div class="ai-layout"><section class="card ai-suggestions"><h3>Жиі қойылатын сұрақтар</h3><button data-question="Бүгін 1А сабақ кестесі қандай?">Бүгінгі сабақ кестесі</button><button data-question="Қоңырау кестесі қандай?">Қоңырау кестесі</button><button data-question="Қосымша үйірмелер қандай?">Қосымша білім беру</button><button data-question="Жаңалықтар қандай?">Мектеп жаңалықтары</button><button data-question="Кабинет қайда?">Кабинет туралы ақпарат</button><p class="hint">Жауаптар жергілікті деректер қорына негізделеді. Интернеттегі AI сервисі қосылмаған.</p></section><section class="card chat"><div class="chat-head"><div class="bot-avatar"><i data-icon="brain-circuit"></i></div><div><b>Smart AI</b><p class="hint">Қолжетімді</p></div></div><div class="chat-messages" id="chat-messages" aria-live="polite"></div><form class="chat-input" id="chat-form"><input id="question" placeholder="Сұрағыңызды жазыңыз..." aria-label="Сұрақ" maxlength="500" required><button aria-label="Жіберу"><i data-icon="send"></i></button></form></section></div>
+</template>
+</body>
+</html>
