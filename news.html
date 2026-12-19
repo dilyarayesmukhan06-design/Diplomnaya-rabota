@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Хабарландырулар | Smart School</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/script.js" defer></script>
+</head>
+<body>
+<div id="root" class="auth-screen ss-auth-loading" role="status">Жүйе жүктелуде…</div>
+
+<template id="tpl-news">
+  <div class="page-intro"><div><h1>Хабарландырулар</h1><p>Мектептің маңызды ақпараттары мен іс-шаралары</p></div><button class="primary admin-only" id="open-news"><i data-icon="plus"></i> Хабарландыру қосу</button></div>
+  <section class="card compact-card"><div class="filters no-margin"><label>Хабарландыруларды іздеу<div class="searchfield"><i data-icon="search"></i><input id="news-search" placeholder="Тақырып немесе мәтін"></div></label><label>Санат<select id="news-type-filter"><option>Барлығы</option><option>Хабарландыру</option><option>Іс-шара</option><option>Асхана</option><option>Маңызды</option></select></label><button class="secondary align-end" id="clear-news">Тазарту</button></div></section>
+  <div class="news-cards" id="news-list"></div>
+  <section class="card cafeteria"><div class="stat-icon orange"><i data-icon="utensils-crossed"></i></div><div><h3>Асхана</h3><p>Асхана туралы жаңа ақпарат хабарландыруларда жарияланады.</p></div></section>
+</template>
+</body>
+</html>
